@@ -1,0 +1,46 @@
+# EIC-koder, kontrollert mot entsoe-py 1.0.0 (mappings.py)
+soner:
+  NO1: 10YNO-1--------2
+  NO2: 10YNO-2--------T
+  NO3: 10YNO-3--------J
+  NO4: 10YNO-4--------9
+  NO5: 10Y1001A1001A48H
+  NO2_NSL: 50Y0JVU59B4JWQCU   # egen auksjon for North Sea Link
+  SE1: 10Y1001A1001A44P
+  SE2: 10Y1001A1001A45N
+  SE3: 10Y1001A1001A46L
+  SE4: 10Y1001A1001A47J
+  DK1: 10YDK-1--------W
+  DK2: 10YDK-2--------M
+  DE_LU: 10Y1001A1001A82H
+  NL: 10YNL----------L
+  FI: 10YFI-1--------U
+  GB: 10YGB----------A        # publisering på ENTSO-E stoppet 15.06.2021
+
+norske_soner: [NO1, NO2, NO3, NO4, NO5]
+
+# ENTSO-E oppgir flyt per grense, ikke per kabel.
+grenser_utland:
+  - [NO2, DK1]     # Skagerrak 1-4 samlet
+  - [NO2, NL]      # NorNed
+  - [NO2, DE_LU]   # NordLink
+  - [NO2, GB]      # North Sea Link
+  - [NO1, SE3]
+  - [NO3, SE2]
+  - [NO4, SE1]
+  - [NO4, SE2]
+  - [NO4, FI]
+
+grenser_innenlands:
+  - [NO1, NO2]
+  - [NO1, NO3]
+  - [NO1, NO5]
+  - [NO2, NO5]
+  - [NO3, NO4]
+  - [NO3, NO5]
+
+# Auksjonssekvens som tilsvarer den felles europeiske day-ahead-auksjonen.
+# ENTSO-E leverer også andre auksjoner: DE_LU har 1 og 2, DK1 og DK2 har 0 og 2.
+hovedauksjon:
+  standard: 0
+  DE_LU: 1

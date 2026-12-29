@@ -1,0 +1,28 @@
+[server]
+headless = true          # nettleseren åpnes av "kraftinnsikt start"
+address = "127.0.0.1"    # bare tilgjengelig på denne maskinen
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+baseRadius = "6px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f9"
+textColor = "#191919"
+borderColor = "#e3e5e8"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#121417"
+secondaryBackgroundColor = "#1a1d21"
+textColor = "#efefef"
+borderColor = "#2c3036"

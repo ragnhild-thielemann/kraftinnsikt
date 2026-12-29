@@ -1,0 +1,93 @@
+# Alle priser er i øre/kWh UTEN mva. gyldig_til er siste dag satsen gjelder.
+# Perioder uten sats her gir feilmelding i beregningen. Det gjettes aldri.
+norgespris:
+  - gyldig_fra: 2025-10-01
+    gyldig_til: 2026-12-31
+    referansepris: 40
+    tak_kwh: {bolig: 5000, fritidsbolig: 1000}
+    kilde: https://www.regjeringen.no/contentassets/dc84ac95544f4725ba7765c65225f089/forskrift-om-norgespris.pdf
+  - gyldig_fra: 2027-01-01
+    gyldig_til: 2027-12-31
+    referansepris: 45
+    tak_kwh: {bolig: 5000, fritidsbolig: 1000}
+    kilde: https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-energidepartementet/id3197963/
+
+# Strømstøtte gjelder bolig, ikke fritidsbolig. grunnlag: 'maanedssnitt' betyr at satsen følger
+# månedens gjennomsnittlige spotpris, 'time' at den beregnes for hver time.
+# Taket på 5 000 kWh er bekreftet for 2025 og senere. For tidligere år er det lagt til grunn.
+stromstotte:
+  - gyldig_fra: 2021-12-01
+    gyldig_til: 2021-12-31
+    terskel: 70
+    dekningsgrad: 0.55
+    grunnlag: maanedssnitt
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2022-01-01
+    gyldig_til: 2022-08-31
+    terskel: 70
+    dekningsgrad: 0.80
+    grunnlag: maanedssnitt
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2022-09-01
+    gyldig_til: 2023-03-31
+    terskel: 70
+    dekningsgrad: 0.90
+    grunnlag: maanedssnitt
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2023-04-01
+    gyldig_til: 2023-05-31
+    terskel: 70
+    dekningsgrad: 0.80
+    grunnlag: maanedssnitt
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2023-06-01
+    gyldig_til: 2023-08-31
+    terskel: 70
+    dekningsgrad: 0.90
+    grunnlag: maanedssnitt
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2023-09-01
+    gyldig_til: 2023-12-31
+    terskel: 70
+    dekningsgrad: 0.90
+    grunnlag: time
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2024-01-01
+    gyldig_til: 2024-12-31
+    terskel: 73
+    dekningsgrad: 0.90
+    grunnlag: time
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2025-01-01
+    gyldig_til: 2025-12-31
+    terskel: 75
+    dekningsgrad: 0.90
+    grunnlag: time
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2026-01-01
+    gyldig_til: 2026-12-31
+    terskel: 77
+    dekningsgrad: 0.90
+    grunnlag: time
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/tema/energi/strom/regjeringens-stromtiltak/id2900232/
+  - gyldig_fra: 2027-01-01
+    gyldig_til: 2027-12-31
+    terskel: 79
+    dekningsgrad: 0.90
+    grunnlag: time
+    tak_kwh: {bolig: 5000}
+    kilde: https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-energidepartementet/id3197963/
+
+# Referansepris i kontrafaktiske beregninger, for måneder før Norgespris fantes.
+kontrafaktisk_referansepris: 40
+
+mva: 0.25

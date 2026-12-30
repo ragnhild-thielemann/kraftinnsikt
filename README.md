@@ -2,6 +2,10 @@
 
 Analyseplattform for norske strømpriser, Norgespris og utenlandsforbindelser.
 
+Prosjektet er en videreutvikling av semesteroppgaven min i ECON3170,
+[En kraftanalyse](https://ragnhild-thielemann.github.io/kraftanalyse.html). Koden og rapporten til
+oppgaven ligger i [Termpaper_ECON3170_2026](https://github.com/ragnhild-thielemann/Termpaper_ECON3170_2026).
+
 Prosjektet henter data fra ENTSO-E, NVE og Norges Bank, lagrer dem i DuckDB og lager både en lokal
 app og den offentlige nettsiden:
 
